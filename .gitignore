@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datos descargados y artefactos pesados
+spa.txt
+spa-eng.zip
+_about.txt
+outputs/checkpoints/*.pt
+outputs/checkpoints/*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Jupyter / VS Code
+.ipynb_checkpoints/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.env
+.env.*
+*.safetensors
+optimizer.pt
+checkpoint-*/
+proyecto_nmt_outputs/
+*.zip

@@ -1,0 +1,42 @@
+{
+  "Mod. A (BiLSTM+Attn)": {
+    "BLEU Global": 26.74,
+    "BLEU Medias (8-18)": 26.93,
+    "BLEU Largas (>18)": 17.71,
+    "Test Loss": 4.4651,
+    "Perplejidad": 86.93,
+    "Parámetros": 14224988,
+    "Tiempo/Época (s)": 53.68,
+    "Latencia (ms/oración)": 60.62
+  },
+  "Mod. B (Transf. Comp.)": {
+    "BLEU Global": 19.96,
+    "BLEU Medias (8-18)": 20.17,
+    "BLEU Largas (>18)": 10.22,
+    "Test Loss": 2.3706,
+    "Perplejidad": 10.7,
+    "Parámetros": 3686876,
+    "Tiempo/Época (s)": 12.85,
+    "Latencia (ms/oración)": 47.06
+  },
+  "Mod. C (Transf. Base)": {
+    "BLEU Global": 26.0,
+    "BLEU Medias (8-18)": 26.17,
+    "BLEU Largas (>18)": 16.0,
+    "Test Loss": 2.0685,
+    "Perplejidad": 7.91,
+    "Parámetros": 55159132,
+    "Tiempo/Época (s)": 40.13,
+    "Latencia (ms/oración)": 138.62
+  },
+  "Mod. D (Fine-Tuning)": {
+    "BLEU Global": 58.7,
+    "BLEU Medias (8-18)": 58.66,
+    "BLEU Largas (>18)": 58.71,
+    "Test Loss": 0.5286,
+    "Perplejidad": 1.7,
+    "Parámetros": 77943296,
+    "Tiempo/Época (s)": 74.64,
+    "Latencia (ms/oración)": 7.25
+  }
+}
