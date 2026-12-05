@@ -1,0 +1,108 @@
+{
+  "audit_timestamp": "2026-12-01T17:57:06.922190+00:00",
+  "test_audit_id": "dbac04ac5648",
+  "corpus_sha256": "eb9502b1ce4c6f2342795343c1f119f167f48c58af3e45d98a6ae0f16f0984f1",
+  "english_vocab_sha256": "cf8d3a8e2e93b088c76084622d9ba3329c672791275e6167433c450adfd9a13c",
+  "spanish_vocab_sha256": "caf1de83606a91a14c64e770557d561babad7dd9328db5ef9f357604b0b35151",
+  "dataset": {
+    "train": 29130,
+    "validation": 3641,
+    "test": 3642
+  },
+  "evaluation_method": {
+    "loss": "Cross-entropy weighted by valid target tokens",
+    "teacher_forcing": 1.0,
+    "padding_excluded": true,
+    "retraining_performed": false,
+    "device": "cpu",
+    "model_d_tokenization": "Subword"
+  },
+  "checkpoint_validation": {
+    "A": {
+      "historical_val_loss": 1.9463063394814206,
+      "recomputed_val_loss": 1.9462674866982987
+    },
+    "B": {
+      "historical_val_loss": 2.348517003812288,
+      "recomputed_val_loss": 2.3485066749070302
+    },
+    "C": {
+      "historical_val_loss": 2.044099868389598,
+      "recomputed_val_loss": 2.044105901785282
+    },
+    "D": {
+      "historical_val_loss": 0.5516778230667114,
+      "recomputed_val_loss": 0.5516170043011551,
+      "selected_configuration": "modelo_d_cfg1"
+    }
+  },
+  "model_a_diagnostic": {
+    "original_test_loss": 4.4651,
+    "test_loss_teacher_forcing_1": 1.9489717513413365,
+    "test_loss_teacher_forcing_0": 4.675326744625722
+  },
+  "corrected_metrics": [
+    {
+      "Modelo": "A",
+      "Validation Loss": 1.9472024147751497,
+      "Validation Perplexity": 7.009051707384775,
+      "Test Loss": 1.9491238436309601,
+      "Test Perplexity": 7.022532048197798
+    },
+    {
+      "Modelo": "B",
+      "Validation Loss": 2.3497884700819283,
+      "Validation Perplexity": 10.483351947594144,
+      "Test Loss": 2.371518728287412,
+      "Test Perplexity": 10.713651059580469
+    },
+    {
+      "Modelo": "C",
+      "Validation Loss": 2.0454882072377116,
+      "Validation Perplexity": 7.732932890307621,
+      "Test Loss": 2.069561776529992,
+      "Test Perplexity": 7.921351035193204
+    },
+    {
+      "Modelo": "D",
+      "Validation Loss": 0.5527276203019927,
+      "Validation Perplexity": 1.7379871274790517,
+      "Test Loss": 0.5285314840242239,
+      "Test Perplexity": 1.6964392303922193
+    }
+  ],
+  "function_validation": [
+    {
+      "Modelo": "A",
+      "Loss auditoria": 1.7876554182275237,
+      "Loss utils.py": 1.7876554182275237,
+      "Diferencia": 0.0,
+      "Tokens compatibles": true,
+      "Validacion": true
+    },
+    {
+      "Modelo": "B",
+      "Loss auditoria": 2.1825796422146095,
+      "Loss utils.py": 2.1825796422146095,
+      "Diferencia": 0.0,
+      "Tokens compatibles": true,
+      "Validacion": true
+    },
+    {
+      "Modelo": "C",
+      "Loss auditoria": 1.940651493493691,
+      "Loss utils.py": 1.940651493493691,
+      "Diferencia": 0.0,
+      "Tokens compatibles": true,
+      "Validacion": true
+    },
+    {
+      "Modelo": "D",
+      "Loss auditoria": 0.5033266173189108,
+      "Loss utils.py": 0.5033266173189108,
+      "Diferencia": 0.0,
+      "Tokens compatibles": true,
+      "Validacion": true
+    }
+  ]
+}

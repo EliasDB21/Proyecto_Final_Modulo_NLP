@@ -1,0 +1,62 @@
+{
+  "test_audit_id": "dbac04ac5648",
+  "selection_seed": 23,
+  "selection_method": "Deterministic selection by source length",
+  "examples": [
+    {
+      "Ejemplo": 1,
+      "Indice test": 1561,
+      "Palabras EN": 8,
+      "Original": "I would rather starve to death than steal.",
+      "Referencia": "Preferiría morir de hambre que robar.",
+      "Modelo A": "preferiria <unk> a italia de muerte",
+      "Modelo B": "preferiria <unk> mas de lo que preferiria",
+      "Modelo C": "preferiria <unk> a la muerte de <unk>",
+      "Modelo D": "Preferiría morir de hambre que robar."
+    },
+    {
+      "Ejemplo": 2,
+      "Indice test": 447,
+      "Palabras EN": 12,
+      "Original": "She looked at several dresses and decided on the most expensive one.",
+      "Referencia": "Ella miró varios vestidos y eligió el más caro.",
+      "Modelo A": "miro en varios segundos y decidio en el mas caro",
+      "Modelo B": "ella miro a las ventanas y se miraron el <unk>",
+      "Modelo C": "ella decidio <unk> y <unk> en una mas caro",
+      "Modelo D": "Ella miró varios vestidos y decidió el más caro."
+    },
+    {
+      "Ejemplo": 3,
+      "Indice test": 70,
+      "Palabras EN": 17,
+      "Original": "Tom's an irritating person to work with because he'll never admit it when he's made a mistake.",
+      "Referencia": "Es fastidioso trabajar con Tom porque nunca admite sus errores.",
+      "Modelo A": "el es una persona de persona para trabajar con porque lo va a lo que el se va a un error",
+      "Modelo B": "tom nunca hizo un error porque nunca admitira escribir un error",
+      "Modelo C": "es una persona con la que tom nunca admitira porque nunca admitira con la persona que sea un error",
+      "Modelo D": "Tom es una persona irritante con la que trabajar porque nunca lo admitirá cuando haya cometido un error."
+    },
+    {
+      "Ejemplo": 4,
+      "Indice test": 3422,
+      "Palabras EN": 22,
+      "Original": "The police can't find a single person who remembers seeing you where you said you were on the night of the murder.",
+      "Referencia": "La policía no puede encontrar ni a una persona que recuerde haberte visto donde dijiste que estabas la noche del asesinato.",
+      "Modelo A": "la policia no puede encontrar una persona que te <unk> de quien <unk> <unk> en la noche del asesinato",
+      "Modelo B": "la policia sabe que estabas en una persona de la noche de la noche",
+      "Modelo C": "la policia dijo que <unk> en la persona que <unk> con la noche del asesinato no puedes encontrar una persona que <unk>",
+      "Modelo D": "La policía no puede encontrar a una sola persona que se acuerde de verte donde dijiste que estabas la noche del asesinato."
+    },
+    {
+      "Ejemplo": 5,
+      "Indice test": 3224,
+      "Palabras EN": 35,
+      "Original": "In 1969, Roger Miller recorded a song called \"You Don't Want My Love.\" Today, this song is better known as \"In the Summer Time.\" It's the first song he wrote and sang that became popular.",
+      "Referencia": "En 1969, Roger Miller grabó una canción llamada \"Tú no quieres mi amor\". Hoy, esta canción es más conocida como \"En el verano\". Es la primera canción que escribió y cantó que se convirtió popular.",
+      "Modelo A": "en <unk> roger miller <unk> una cancion por cual no quieres que mi cancion es tan probable como se paraba",
+      "Modelo B": "el es la primera vez que el amor y el primer amor en un pueblo no quiere que te <unk> de mi cancion",
+      "Modelo C": "la cancion que es la primera cancion que no quieres <unk> en mi cancion que el es de <unk> en el cielo <unk> de hoy en el campo lo que la letra no quiere decir que <unk> a la letra",
+      "Modelo D": "En 1969, Roger Miller grabó una canción llamada \"You Don't Want My Love\". Hoy en día, esta canción es más conocida como \"In the Summer Time\". Es la primera canción que escribió y cantó que se hizo popular."
+    }
+  ]
+}

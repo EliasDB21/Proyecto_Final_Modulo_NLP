@@ -1,0 +1,9 @@
+﻿,Mod. A (BiLSTM+Attn),Mod. B (Transf. Comp.),Mod. C (Transf. Base),Mod. D (Fine-Tuning)
+BLEU Global,31.26,19.96,26.0,58.7
+BLEU Medias (8-18),31.48,20.17,26.17,58.66
+BLEU Largas (>18),21.17,10.22,16.0,58.71
+Test Loss,1.9491,2.3715,2.0696,0.5286
+Perplejidad,7.02,10.71,7.92,1.7
+Parámetros,14224988.0,3686876.0,55159132.0,77943296.0
+Tiempo/Época (s),53.15,12.85,40.13,74.64
+Latencia (ms/oración),70.17,46.04,140.0,119.37

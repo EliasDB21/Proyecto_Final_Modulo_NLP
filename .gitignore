@@ -30,3 +30,4 @@ optimizer.pt
 checkpoint-*/
 proyecto_nmt_outputs/
 *.zip
+spa-eng.zip.*
